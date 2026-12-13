@@ -1,0 +1,28 @@
+{
+  "telegram": {
+    "bot_token": "YOUR_BOT_TOKEN_HERE",
+    "chat_id": "YOUR_CHAT_ID_HERE"
+  },
+  "thresholds": {
+    "highstock_price": "HIDDEN",
+    "fallback_price": "HIDDEN",
+    "recent_days": "HIDDEN"
+  },
+  "ma_periods": {
+    "short": "HIDDEN",
+    "long": "HIDDEN"
+  },
+  "signal_levels": {
+    "green_above": "HIDDEN",
+    "yellow_above": "HIDDEN",
+    "red_below": "HIDDEN"
+  },
+  "chart": {
+    "send_chart": true,
+    "chart_days": 252
+  },
+  "backtest": {
+    "lookback_years": "HIDDEN",
+    "forward_days": [10, 20, 60, 120]
+  }
+}

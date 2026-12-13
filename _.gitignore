@@ -1,0 +1,20 @@
+# 設定檔（含敏感參數）
+config.json
+
+# 執行產生的檔案
+*.csv
+*.png
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
