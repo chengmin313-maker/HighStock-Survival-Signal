@@ -1,0 +1,13 @@
+config.json
+*.csv
+*.png
+*.log
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.vscode/
+.idea/
+*.swp
+*.swo
